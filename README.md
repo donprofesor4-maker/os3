@@ -41,3 +41,9 @@ El registro por nombre es para clase supervisada. En la misma computadora y nave
 Verificación en producción del backend v7 con alumno ficticio: alta, guardado, recuperación del píxel del diseñador, reenvío sin duplicado, rechazo de token incorrecto y conservación de las rutas de los otros grados. La hoja privada muestra el reporte en OS3_Resumen y OS3_Envios.
 
 Verificación en navegador: completar misión mediante Hacker, recargar, cambiar a un segundo alumno vacío y recuperar el primero; diseñador 32 × 32, descarga de PNG real de 1024 × 1024 y expediente individual.
+
+## Pixel Lab en una pantalla
+
+El área de juego se ajusta al ancho y a la altura disponibles del navegador. Paleta, lienzo, instrucciones, botones y estado del alumno permanecen dentro de la ventana. En ventanas estrechas, el selector de niveles reemplaza la columna lateral. El expediente conserva su propia vista de consulta. El código se edita dentro de su cuadro; las instrucciones extensas del manual se abren en un panel flotante.
+
+La guía LED, las misiones, los diseños y los perfiles conservan sus datos. Prueba visual en ventanas de 1366 × 768, 1024 × 600, 562 × 750 y 390 × 844; comprobación de límites del lienzo, botones, pregunta final y barra inferior. La primera misión se completó y se recuperó al recargar con la nueva distribución.
